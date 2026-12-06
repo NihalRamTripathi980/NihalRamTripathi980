@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nihal Ram Tripathi</h1>
-<h3 align="center">🚀 Software Engineer | Mobile (Flutter) + Backend (Spring Boot, Java)</h3>
+<h3 align="center">🚀 Software Engineer | Java Backend Developer | Spring Boot | Microservices | Distributed Systems </h3>
 
 <p align="center">
 I build scalable mobile applications and backend systems powering real-world fintech use cases.
