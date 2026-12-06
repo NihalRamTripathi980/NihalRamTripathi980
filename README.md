@@ -1,8 +1,9 @@
+
 <h1 align="center">Hi 👋, I'm Nihal Ram Tripathi</h1>
-<h3 align="center">🚀 Software Engineer | Java Backend Developer | Spring Boot | Microservices | Distributed Systems </h3>
+<h3 align="center">Java Backend Developer | Spring Boot | Microservices | Distributed Systems</h3>
 
 <p align="center">
-I build scalable mobile applications and backend systems powering real-world fintech use cases.
+  Building secure, scalable, and high-performance backend systems for real-world fintech applications.
 </p>
 
 ---
@@ -10,67 +11,87 @@ I build scalable mobile applications and backend systems powering real-world fin
 ## 🧠 About Me
 
 - 💼 Software Engineer at **Xtracap Fintech Private Limited**
-- 📱 3+ years building **production-grade Flutter apps**
-- ⚙️ Backend engineer with **Spring Boot, REST APIs, PostgreSQL**
-- 🔁 Strong understanding of **end-to-end system design (Mobile ↔ Backend ↔ DB)**
-- 🏗️ Focused on **scalable architecture, performance, and clean code**
-- 🚀 Currently diving deeper into **system design & distributed systems**
+- ☕ 3.6+ years of professional software development experience
+- ⚙️ Specialized in **Java, Spring Boot, and Microservices**
+- 🔐 Experience with **Spring Security, JWT, and Role-Based Authorization**
+- 🗄️ Working with **PostgreSQL, JPA, Hibernate, and REST APIs**
+- 🔄 Exploring **Apache Kafka, Redis, and Distributed Systems**
+- 🏗️ Interested in System Design, Scalable Architecture, and Design Patterns
 
 ---
 
 ## 💼 Professional Experience
 
 ### 🏦 Xtracap Fintech Private Limited
-**Software Engineer**
+**Software Engineer | Java Backend Development**
 
-- Developed and maintained **fintech mobile applications** using Flutter
-- Designed and integrated **RESTful APIs** with Spring Boot backend
-- Worked on **payment flows, UPI systems, and mandate-based transactions**
-- Improved app performance and responsiveness across devices
-- Collaborated across teams to deliver **production-ready features end-to-end**
+- Developed and maintained backend services using **Java and Spring Boot**
+- Designed and developed RESTful APIs for fintech applications
+- Worked on migrating monolithic architecture into **Microservices**
+- Implemented secure authentication and multi-role authorization using **Spring Security and JWT**
+- Implemented AES payload encryption with RSA-based key encryption for secure API communication
+- Developed and integrated **5+ microservices** for supply chain financing workflows
+- Applied OOP principles and design patterns such as Factory, Builder, and Strategy
+- Worked with PostgreSQL, JPA, Hibernate, and service-to-service communication
 
 ---
 
 ## 🚀 Key Projects
 
-### 💰 MapTap — Fintech Platform
-> Backend-driven payment system with UPI & auto mandates
+### 💰 MapTap — Fintech Backend Platform
 
-- Built backend using **Spring Boot + PostgreSQL**
-- Designed APIs for **user onboarding, UPI ID generation, and payments**
-- Implemented **secure transaction handling**
-- Focused on **modular architecture and scalability**
+> A microservices-based fintech platform focused on lending, borrowing, and financial tracking.
 
----
+- Designed backend architecture using **Java and Spring Boot**
+- Developed REST APIs for authentication, user management, loans, and payments
+- Implemented JWT-based authentication and authorization
+- Integrated **Spring Cloud Gateway and Eureka Service Discovery**
+- Implemented centralized request/response logging using **Apache Kafka**
+- Used PostgreSQL for persistent data storage
+- Exploring Redis, Docker, and distributed system design
 
-### 📊 MyPurse — Expense Tracker App
-> Personal finance management app
+### 📊 MyPurse — Personal Finance Platform
 
-- Built using **Flutter with clean architecture**
-- Implemented **budget tracking, analytics, and transaction history**
-- Used **Provider for state management**
-- Designed responsive and intuitive UI
+> Personal finance management application.
+
+- Worked on financial transaction management and expense tracking
+- Focused on API integration and structured data handling
 
 ---
 
 ## ⚙️ Tech Stack
 
-### 📱 Mobile
-- Flutter (Dart)
-- Kotlin (Android)
-- State Management: Provider, GetX, BLoC
-
-### ⚙️ Backend
+### ☕ Backend Development
 - Java
 - Spring Boot
-- REST APIs
-- JPA / Hibernate
-- PostgreSQL
+- Spring MVC
+- Spring Security
+- Spring Data JPA
+- Hibernate
+- RESTful APIs
+- Microservices Architecture
 
-### 🧰 Tools
-- Git, GitHub
-- Firebase
-- MySQL, SQLite
+### 🔄 Distributed Systems & Messaging
+- Apache Kafka
+- Spring Cloud Gateway
+- Netflix Eureka
+- OpenFeign
+- Resilience4j
+- Redis
+
+### 🗄️ Databases
+- PostgreSQL
+- MySQL
+- H2 Database
+- MongoDB
+
+### 🧰 Tools & Technologies
+- Maven
+- Git & GitHub
+- Docker
+- Postman
+- IntelliJ IDEA
+- Linux
 
 ---
 
@@ -89,10 +110,12 @@ I build scalable mobile applications and backend systems powering real-world fin
 
 ## 🎯 What I Bring
 
-- ✅ Ability to build **end-to-end products (Mobile + Backend)**
-- ✅ Strong foundation in **data structures, concurrency, and APIs**
-- ✅ Experience with **real-world fintech systems**
-- ✅ Clean, maintainable, and scalable code practices
+- ✅ Strong foundation in **Java and Object-Oriented Programming**
+- ✅ Experience building production-grade backend services
+- ✅ Understanding of microservices architecture and distributed systems
+- ✅ Experience implementing secure REST APIs
+- ✅ Knowledge of database design and optimization
+- ✅ Focus on clean code, design patterns, and scalable architecture
 
 ---
 
@@ -112,4 +135,4 @@ I build scalable mobile applications and backend systems powering real-world fin
 
 ---
 
-⭐ *Building systems. Not just features.*
+⭐ *Building scalable backend systems. Solving real-world problems.*
